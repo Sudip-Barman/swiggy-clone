@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        *{
+            margin:0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        body{
+            overflow-y: hidden;
+        }
+        .btns{
+            height: 10vh;
+            width: 98%;
+            display: flex;
+            position: relative;
+            top: 10px;
+            left: 5px;
+
+        }
+        #btn{
+            height:100%;
+            width: 70%;
+            display: flex;
+            justify-content: start;
+            align-items: center;
+            gap:3% ;
+
+        }
+        .arrow{
+            height: 100%;
+            width: 30%;
+            display: flex;
+            justify-content: start;
+            align-items: center;
+        }
+        .arrow1,.arrow2{
+            font-size: 1em;
+            padding: 5px;
+            color: rgb(54, 54, 54);
+            background-color:rgb(231, 226, 226);
+            border-radius: 50%;
+            font-weight: 100;
+            position: absolute;
+            transform: rotate(-90deg);
+            right:2%;
+        }
+        .arrow2{
+            transform: rotate(90deg);
+            right: 5%;
+        }
+        a{
+            padding: 20px;
+            font-size: 4vh;
+            text-decoration: none;
+            /* border: 2px solid rgb(97, 94, 94); */
+            box-shadow: 0px 0px 2px;
+            border-radius:5vh;
+            color:rgb(97, 94, 94) ;
+        }
+        a:hover{
+            color: rgb(255,82,0);
+        }
+        #current{
+            background-color:rgb(255,82,0) ;
+            color: white;
+        }
+        .about{
+            height:70vh;
+            width: 96%;
+            /* border: 1px solid black; */
+            display: grid;
+            position: relative;
+            left: 2%;
+            top: 30px;
+            gap: 3%;
+            grid-template-columns: repeat(3,1fr);
+        }
+        .person{
+            /* border: 1px solid black; */
+            border-radius: 5vh;
+            /* display: flex; */
+        }
+        img{
+            /* height: 10vh; */
+            /* width: 100%; */
+        }
+        .details_arrow{
+            position: static;
+            transform: translateX(300px) rotate(-90deg);
+            padding: 5px;
+            background-color:rgb(231, 226, 226) ;
+            border-radius: 50%;
+        }
+        h2{
+            /* position: absolute; */
+            bottom: 12%;
+            margin-left: 2%;
+            color: rgb(72, 72, 72);
+        }
+        p{
+            /* position: absolute; */
+            bottom: 1%;
+            margin-left: 2%;
+            font-size: 3.2vh;
+            width: 65%;
+            color: grey;
+        }
+        @media(max-width:1000px){
+            .btns{
+            height: 6vh;
+            width: 98%;
+            display: flex;
+            position: relative;
+            top: 10px;
+            left: 5px;
+            
+
+        }
+        #btn{
+            height:100%;
+            width: 70%;
+            display: flex;
+            justify-content: start;
+            align-items: center;
+            gap:3% ;
+
+        }
+        .arrow{
+            height: 100%;
+            width: 30%;
+            display: flex;
+            justify-content: start;
+            align-items: center;
+        }
+        .arrow1,.arrow2{
+            font-size: 1em;
+            padding: 3px;
+            color: rgb(54, 54, 54);
+            background-color:rgb(231, 226, 226);
+            border-radius: 50%;
+            font-weight: 100;
+            position: absolute;
+            transform: rotate(-90deg);
+            right:2%;
+        }
+        .arrow2{
+            transform: rotate(90deg);
+            right: 5%;
+        }
+        a{
+            padding: 12px;
+            font-size: 4vh;
+            text-decoration: none;
+            /* border: 2px solid rgb(97, 94, 94); */
+            box-shadow: 0px 0px 2px;
+            border-radius:5vh;
+            color:rgb(97, 94, 94) ;
+        }
+         .about{
+            height:45vh;
+            width: 96%;
+            /* border: 1px solid black; */
+            display: grid;
+            position: relative;
+            left: 2%;
+            top: 25px;
+            gap: 3%;
+            grid-template-columns: repeat(3,1fr);
+        }
+        }
+    </style>
+</head>
+<body>
+    <div class="btns">
+        <div id="btn">
+            <a href="management_team.html" id="current">Management Team</a>
+            <a href="board_of_directors.html">Board of Directors</a>
+        </div>
+        <div class="arrow">
+            <i class="fa-solid fa-arrow-down arrow2"></i>
+            <i class="fa-solid fa-arrow-down arrow1"></i>
+        </div>
+    </div>
+    <div class="about">
+    <div class="about">
+        <div class="person">
+            <img src="images/members/management-member-08.webp" alt="">
+            <i class="fa-solid fa-arrow-down details_arrow"></i>
+            <h2>Srisharsha Majety</h2>
+            <p>Managing Director and Group CEO</p>
+        </div>
+        <div class="person">
+            <img src="images/members/management-member-01.webp" alt="">
+            <i class="fa-solid fa-arrow-down details_arrow"></i>
+            <h2>Nandan Reddy</h2>
+            <p>Whole-time-Director and Head of Innovation</p>
+        </div>
+        <div class="person">
+            <img src="images/members/management-member-02.webp" alt="">
+            <i class="fa-solid fa-arrow-down details_arrow"></i>
+            <h2>Rohit Kapoor</h2>
+            <p>CEO-Food Marketplace</p>
+        </div>
+    </div>
+    </div>
+</body>
+</html>
